@@ -1,0 +1,7 @@
+C:\Users\ANTUANET\Desktop\visual estudio programación\PC3 EJERCICIO 1\PC3 PREGUNTA 5\bin\Debug\PC3 PREGUNTA 5.exe.config
+C:\Users\ANTUANET\Desktop\visual estudio programación\PC3 EJERCICIO 1\PC3 PREGUNTA 5\bin\Debug\PC3 PREGUNTA 5.exe
+C:\Users\ANTUANET\Desktop\visual estudio programación\PC3 EJERCICIO 1\PC3 PREGUNTA 5\bin\Debug\PC3 PREGUNTA 5.pdb
+C:\Users\ANTUANET\Desktop\visual estudio programación\PC3 EJERCICIO 1\PC3 PREGUNTA 5\obj\Debug\PC3 PREGUNTA 5.csproj.AssemblyReference.cache
+C:\Users\ANTUANET\Desktop\visual estudio programación\PC3 EJERCICIO 1\PC3 PREGUNTA 5\obj\Debug\PC3 PREGUNTA 5.csproj.CoreCompileInputs.cache
+C:\Users\ANTUANET\Desktop\visual estudio programación\PC3 EJERCICIO 1\PC3 PREGUNTA 5\obj\Debug\PC3 PREGUNTA 5.exe
+C:\Users\ANTUANET\Desktop\visual estudio programación\PC3 EJERCICIO 1\PC3 PREGUNTA 5\obj\Debug\PC3 PREGUNTA 5.pdb

@@ -1,0 +1,7 @@
+C:\Users\ANTUANET\Desktop\visual estudio programación\ejercicio 3 semana2\obj\Debug\ejercicio 3 semana2.csproj.AssemblyReference.cache
+C:\Users\ANTUANET\Desktop\visual estudio programación\ejercicio 3 semana2\obj\Debug\ejercicio 3 semana2.csproj.CoreCompileInputs.cache
+C:\Users\ANTUANET\Desktop\visual estudio programación\ejercicio 3 semana2\bin\Debug\ejercicio 3 semana2.exe.config
+C:\Users\ANTUANET\Desktop\visual estudio programación\ejercicio 3 semana2\bin\Debug\ejercicio 3 semana2.exe
+C:\Users\ANTUANET\Desktop\visual estudio programación\ejercicio 3 semana2\bin\Debug\ejercicio 3 semana2.pdb
+C:\Users\ANTUANET\Desktop\visual estudio programación\ejercicio 3 semana2\obj\Debug\ejercicio 3 semana2.exe
+C:\Users\ANTUANET\Desktop\visual estudio programación\ejercicio 3 semana2\obj\Debug\ejercicio 3 semana2.pdb
